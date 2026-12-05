@@ -5,7 +5,7 @@
 프론트엔드에서 시작해 풀스택으로 넓혀 가는 개발자예요.
 퇴근 후에는 일상에서 발견한 작은 불편을 직접 해결하는 앱을 만들고 있어요.
 
-**LifeCareLog(라이프케어로그)**는 그런 아이디어를 하나씩 꺼내 보는 작은 소프트웨어 공방입니다.
+<strong>LifeCareLog(라이프케어로그)</strong>는 그런 아이디어를 하나씩 꺼내 보는 작은 소프트웨어 공방입니다.
 기획부터 디자인, 개발, 출시, 운영까지 — 그리고 실제로 한 사람이 써 주는 순간까지 관심을 두고 만들어요.
 
 [LifeCareLog](https://lifecarelog.co.kr/) · [개발 블로그](https://blog.lifecarelog.co.kr/) · [Velog](https://velog.io/@lifecarelog) · [Threads](https://www.threads.com/@lifecarelog_official) · [X](https://x.com/lifecarelog)
