@@ -14,7 +14,7 @@
 
 | 제품 | 무엇을 해결할까 | 상태 |
 | :--- | :--- | :--- |
-| [마디로그](https://madilog.lifecarelog.co.kr/) | 하루의 기록, 일정, 그리고 일기 | [iOS 출시](https://apps.apple.com/kr/app/id6840080213) |
+| [마디로그](https://madilog.lifecarelog.co.kr/) | 하루의 기록, 일정, 그리고 일기 | [iOS 출시](https://apps.apple.com/kr/app/id6840080213) · Android 준비 중 |
 | 퇴근종 | 나의 퇴근 시간과 실제 퇴근을 기록 | 앱인토스 출시 |
 | 사라진 물건 지도 | 자꾸 잃어버리는 물건의 마지막 기억 | 앱인토스 출시 |
 | 위디데이 | 결혼 준비의 복잡한 일정을 한곳에 | 출시 준비 중 |
@@ -27,6 +27,21 @@
 - **Engineering:** 테스트 가능한 설계, 관측 가능성, 과도한 복잡성 줄이기.
 - **AI:** Claude · Codex · Gemini를 함께 활용하되 결과는 직접 검증합니다.
 - **Design:** 사용하기 편하고, 조금은 기분 좋은 인터페이스.
+
+### 이렇게 만들어요
+
+1. **스펙 먼저** — PRD에 수용 기준을 적고, 그 기준을 테스트로 옮긴 다음 구현해요 (TDD · BDD).
+2. **다른 눈으로 한 번 더** — 만든 모델과 다른 모델이 리뷰하고, 고위험 변경은 사람이 마지막에 봐요.
+3. **화면에서 확인** — 테스트 통과로 끝내지 않고 실제 화면·기기에서 보고 나서 출시해요.
+4. **쓸모없는 건 덜어내기** — 의미 없는 테스트와 코드는 지우고, 진짜 확인이 필요한 것만 남겨요.
+
+### 최근 글
+
+- [라이프케어로그의 작은 소프트웨어 공방 — 브랜드를 다시 만든 기록](https://blog.lifecarelog.co.kr/post/devlog/lifecarelog-little-workshop-rebrand/) · 12.05
+- [마디로그 써보기 — 오늘 한 장, 타임블록, 기분 달력](https://blog.lifecarelog.co.kr/post/product/madilog-diary-calendar-demo/) · 12.02
+- [Expo Router 58 소식 — 마디로그에서 먼저 확인할 화면 전환](https://blog.lifecarelog.co.kr/post/frontend/expo-router-58-release-madilog-notes/) · 12.02
+
+[개발 블로그에서 더 보기 →](https://blog.lifecarelog.co.kr/)
 
 ### 즐겨 사용하는 도구
 
