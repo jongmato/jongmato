@@ -1,65 +1,41 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ffecd2,100:fcb69f&height=180&section=header&text=Hi,%20I'm%20Jonghyun&fontSize=36&fontColor=2d3436&fontAlignY=35&animation=fadeIn" alt="header" />
+<img src="./assets/header.svg" alt="Jonghyun — Small things, better days. Design, build, ship." width="100%" />
 
-<div align="center">
+## 안녕하세요, 원종현입니다 🍅
 
-**Solo Developer building products that matter**
+프론트엔드에서 시작해 풀스택으로 넓혀 가는 개발자예요.
+퇴근 후에는 일상에서 발견한 작은 불편을 직접 해결하는 앱을 만들고 있어요.
 
-`Next.js` · `React Native` · `FastAPI` · `Supabase`
+**LifeCareLog(라이프케어로그)**는 그런 아이디어를 하나씩 꺼내 보는 작은 소프트웨어 공방입니다.
+기획부터 디자인, 개발, 출시, 운영까지 — 그리고 실제로 한 사람이 써 주는 순간까지 관심을 두고 만들어요.
 
-[lifecarelog.co.kr](https://lifecarelog.co.kr) · [X](https://x.com/lifecarelog) · [Threads](https://www.threads.com/@lifecarelog_official)
+[LifeCareLog](https://lifecarelog.co.kr/) · [개발 블로그](https://blog.lifecarelog.co.kr/) · [Velog](https://velog.io/@lifecarelog) · [Threads](https://www.threads.com/@lifecarelog_official) · [X](https://x.com/lifecarelog)
 
-</div>
+## 요즘 만드는 것
 
----
+| 제품 | 무엇을 해결할까 | 상태 |
+| :--- | :--- | :--- |
+| [마디로그](https://madilog.lifecarelog.co.kr/) | 하루의 기록, 일정, 그리고 일기 | [iOS 출시](https://apps.apple.com/kr/app/id6840080213) |
+| 퇴근종 | 나의 퇴근 시간과 실제 퇴근을 기록 | 앱인토스 출시 |
+| 사라진 물건 지도 | 자꾸 잃어버리는 물건의 마지막 기억 | 앱인토스 출시 |
+| 위디데이 | 결혼 준비의 복잡한 일정을 한곳에 | 출시 준비 중 |
 
-### About Me
+<img align="right" src="./assets/haru.png" alt="LifeCareLog의 하루주머니 캐릭터" width="116" />
 
-프론트엔드에서 시작해 풀스택으로 확장하고 있는 1인 개발자입니다.
-**LifeCareLog** 브랜드 아래 여러 서비스를 만들고 있습니다.
+### 작은 소프트웨어 공방
 
-- Working on **LifeCareLog** — AI-powered life management platform
-- Building with Next.js 16, Expo SDK 55, FastAPI, Supabase
-- Exploring AI agent workflows with LangGraph & n8n
+- **Product:** 문제를 발견하고, 작게 만들고, 사용자의 반응을 듣습니다.
+- **Engineering:** 테스트 가능한 설계, 관측 가능성, 과도한 복잡성 줄이기.
+- **AI:** Claude · Codex · Gemini를 함께 활용하되 결과는 직접 검증합니다.
+- **Design:** 사용하기 편하고, 조금은 기분 좋은 인터페이스.
 
----
+### 즐겨 사용하는 도구
 
-### Tech Stack
-
-<div align="center">
-
-[![Skills](https://skillicons.dev/icons?i=ts,react,nextjs,tailwind,python,fastapi,supabase,docker,cloudflare,figma&theme=light)](https://skillicons.dev)
-
-</div>
-
----
-
-### GitHub Stats
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com/?user=jongmato&theme=default&hide_border=true&ring=e17055&fire=e17055&currStreakLabel=e17055" alt="GitHub Streak" />
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=jongmato&theme=minimal&hide_border=true&area=true&area_color=fcb69f&line=e17055&point=2d3436" alt="Activity Graph" />
-</div>
+| 영역 | 도구 |
+| :--- | :--- |
+| Web & App | TypeScript · React · Next.js · Expo / React Native |
+| Backend & Data | Python · FastAPI · PostgreSQL · Supabase · SQLite |
+| Infra | Cloudflare · Docker · GitHub Actions |
+| Design & AI | Figma · Claude · Codex · Gemini |
 
 ---
-
-### Projects
-
-| Project | Description | Stack |
-|---------|-------------|-------|
-| [**LifeCareLog**](https://lifecarelog.co.kr) | Brand landing & portfolio | Next.js 16, TailwindCSS V4, Framer Motion |
-| **Plan-L** | AI legal information search | Next.js, FastAPI, LangGraph, Supabase |
-| **Plan-T** | AI mental health platform | Expo, FastAPI, Supabase |
-| **Plan-C** | Financial life planner | Next.js, Supabase |
-
----
-
-<div align="center">
-
-*"Build small, ship fast, learn always."*
-
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ffecd2,100:fcb69f&height=100&section=footer" alt="footer" />
+<sub>Frontend → full-stack. Building small, thoughtful products independently and sharing what I learn along the way.</sub>
