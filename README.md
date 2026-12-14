@@ -17,7 +17,8 @@
 | [마디로그](https://madilog.lifecarelog.co.kr/) | 하루의 기록, 일정, 그리고 일기 | [iOS 출시](https://apps.apple.com/kr/app/id6840080213) · Android 준비 중 |
 | 퇴근종 | 나의 퇴근 시간과 실제 퇴근을 기록 | 앱인토스 출시 |
 | 사라진 물건 지도 | 자꾸 잃어버리는 물건의 마지막 기억 | 앱인토스 출시 |
-| 위디데이 | 결혼 준비의 복잡한 일정을 한곳에 | 출시 준비 중 |
+| [위디데이](https://wedday.lifecarelog.co.kr/) | 둘이 같이 보는 결혼 준비 가계부·일정·할 일 | [iOS 출시](https://apps.apple.com/kr/app/id6843613536) (한국) |
+| [KPEEK](https://kpeek.lifecarelog.co.kr/) | 서울·부산 등 새 가게·축제와 여행 기록을 담은 한국 여행 가이드 | 웹 공개 (한국어·영어·일본어) |
 
 <img align="right" src="./assets/haru.png" alt="LifeCareLog의 하루주머니 캐릭터" width="116" />
 
