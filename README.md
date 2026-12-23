@@ -1,4 +1,4 @@
-<img src="./assets/header.svg" alt="Jonghyun — Small things, better days. Design, build, ship." width="100%" />
+<img src="./assets/profile-card.png" alt="jongmato — Small things, better days. Design, build, grow." width="100%" />
 
 ## 안녕하세요, 원종현입니다 🍅
 
@@ -9,6 +9,12 @@
 기획부터 디자인, 개발, 출시, 운영까지 — 그리고 실제로 한 사람이 써 주는 순간까지 관심을 두고 만들어요.
 
 [LifeCareLog](https://lifecarelog.co.kr/) · [개발 블로그](https://blog.lifecarelog.co.kr/) · [Velog](https://velog.io/@lifecarelog) · [Threads](https://www.threads.com/@lifecarelog_official) · [X](https://x.com/lifecarelog)
+
+## 조금씩 자라는 개발 기록
+
+<img src="./assets/contribution-garden.png" alt="2025년 12월 21일부터 2026년 12월 23일까지 GitHub 공개 기여도, 활동한 날 34일" width="100%" />
+
+<sub>2026.12.23 공개 GitHub 기여도 스냅샷 · [실시간 기여도 보기](https://github.com/jongmato)</sub>
 
 ## 요즘 만드는 것
 
